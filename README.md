@@ -63,7 +63,7 @@ To clone and run the Flutter app locally:
 
 ```bash
 # Clone the repository
-git clone https://github.com/Maisheta/Wavlo.git
+git clone https://github.com/Nourhan-mo7amed/Wavlo.git
 cd Wavlo
 
 # Get Flutter packages
